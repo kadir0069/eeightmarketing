@@ -1,0 +1,378 @@
+@import "tailwindcss";
+
+
+
+@property --angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.border-animate {
+  padding: 1.5px;
+  background: conic-gradient(
+    from var(--angle),
+    transparent 0deg,
+    transparent 260deg,
+    rgba(0,232,255,0.1) 290deg,
+    rgba(0,232,255,0.9) 320deg,
+    #86b4b4 340deg,
+    rgba(0,232,255,0.9) 355deg,
+    transparent 360deg
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: borderRotate 3s linear infinite;
+}
+
+@keyframes borderRotate {
+  to {
+    --angle: 360deg;
+  }
+}
+
+@font-face {
+  font-family: "Neue Haas Grotesk Text Pro";
+  src: url("./assets/font/NeueHaasDisplayXXThin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Neue Haas Grotesk Text Pro";
+  src: url("./assets/font/NeueHaasDisplayXThin.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Neue Haas Grotesk Text Pro";
+  src: url("./assets/font/NeueHaasDisplayThin.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Neue Haas Grotesk Text Pro";
+  src: url("./assets/font/NeueHaasDisplayLight.ttf") format("truetype");
+  font-weight: 350;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Neue Haas Grotesk Text Pro";
+  src: url("./assets/font/NeueHaasDisplayRoman.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Neue Haas Grotesk Text Pro";
+  src: url("./assets/font/NeueHaasDisplayMediu.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Neue Haas Grotesk Text Pro";
+  src: url("./assets/font/NeueHaasDisplayBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Neue Haas Grotesk Text Pro";
+  src: url("./assets/font/NeueHaasDisplayBlack.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+
+@layer utilities {
+  .accountfas {
+    font-family: 'Neue Haas Grotesk Text Pro';
+    @apply font-medium text-[18px] sm:text-[22px] lg:text-[24px] leading-[150%] bg-linear-to-b from-white via-white to-[#999999] bg-clip-text text-transparent truncate;
+  }
+}
+
+
+
+
+.text-base-haas {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  @apply font-normal text-[14px] tracking-[0%] bg-transparent placeholder:text-white/25 text-left focus:outline-hidden outline-hidden! border-none leading-[150%] text-[#ffffffd9] w-full;
+}
+
+
+
+/* BillingInfo start */
+
+.billing-fieldset {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  @apply m-0 box-border min-h-[54px] flex flex-col justify-center px-4 py-0 rounded-[14px];
+  border: 1.5px solid #ffffff59;
+}
+
+
+.billing-fieldset legend {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  @apply px-1 text-[12px] leading-none text-white/60 mb-[2px];
+}
+
+.billing-empty {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  @apply min-h-[54px] flex items-center px-4 border-[1.5px] border-white/35 rounded-[14px];
+}
+
+.billing-input {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  @apply w-full bg-transparent outline-none border-none text-[14px] text-white/85 leading-[1.2];
+}
+
+.label-span {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  @apply relative z-10 font-normal;
+  color: #FFFFFFB2;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0px;
+}
+
+.group-label {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 160%;
+  color: #FFFFFF80;
+  text-transform: uppercase;
+  
+}
+
+.nav-item {
+  @apply relative text-white flex items-center gap-2 px-5 py-3 rounded-2xl overflow-hidden leading-[150%] w-full;
+  border-width: 1px solid #ffffff00;
+  background: transparent;
+}
+
+.nav-item.active {
+  background: linear-gradient(70.23deg, rgba(0, 232, 255, 0.4) 5.45%, rgba(3, 33, 40, 0.04) 66.07%);
+  border-color: rgba(255, 255, 255, 0.15);
+  border-width: 1px;
+  border-style: solid;
+}
+
+.logo-e8 {
+  @apply font-bold text-[32px] leading-[160%] uppercase text-white;
+}
+
+.logo-markets {
+  @apply font-medium text-[12px] leading-[160%] uppercase text-white;
+}
+
+.james-name {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  font-weight: 500;
+  @apply  text-[16px] leading-[150%] text-white;
+}
+
+.E8-Accoun {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  font-weight: 500;
+  @apply  text-[16px] leading-[150%] text-white;
+}
+
+
+.gmail {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  font-weight: 400;
+}
+.Bold-700 {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  font-weight: 700;
+}
+
+.user {
+   font-family: 'Neue Haas Grotesk Text Pro';
+  font-weight: 500;
+}
+
+
+
+
+.filter-label {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 150%;
+  color: #FFFFFFB2;
+  
+}
+.table-header {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  color: white;
+}
+
+
+.News_p {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  @apply text-[14px] leading-[150%] text-white/70 font-normal;
+  
+}
+
+.News_Date {
+  font-family: 'Neue Haas Grotesk Text Pro';
+  @apply text-[14px] leading-[160%] text-white font-normal;
+  
+}
+
+
+.stat-card-border {
+  background: linear-gradient(180.85deg,
+      rgba(255, 255, 255, 0.3) 0.88%,
+      rgba(255, 255, 255, 0.18) 17.77%,
+      rgba(255, 255, 255, 0.03) 49.68%);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+
+.icon-box-border {
+  background: linear-gradient(180deg,
+      rgba(255, 255, 255, 0.6) 0%,
+      rgba(255, 255, 255, 0.042) 40.91%);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+
+.gradient-border-fade {
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(180deg,
+      rgba(255, 255, 255, 0.4) 0%,
+      rgba(255, 255, 255, 0) 59.09%);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+
+.gradient-border-card {
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  padding: 1px;
+  background: linear-gradient(180.85deg,
+      rgba(255, 255, 255, 0.3) 0.88%,
+      rgba(255, 255, 255, 0.18) 17.77%,
+      rgba(255, 255, 255, 0.03) 49.68%);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+
+.btn-cyan {
+  background: linear-gradient(70.93deg,
+      rgba(0, 232, 255, 0.4) 8.29%,
+      rgba(3, 33, 40, 0.04) 65.83%);
+  border: none;
+  cursor: pointer;
+}
+
+/* gradient border */
+.btn-cyan__border {
+  background: linear-gradient(267.18deg,
+      rgba(233, 251, 255, 0.2) 2.14%,
+      rgba(255, 255, 255, 0.15) 96.58%);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* gradient border — 3-stop cyan-white fade horizontal */
+.gradient-border-panel {
+  background: linear-gradient(265.37deg,
+      rgba(157, 238, 255, 0.15) 3.39%,
+      rgba(255, 255, 255, 0.09) 35.69%,
+      rgba(255, 255, 255, 0.045) 96.72%);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+
+
+.Tooltip {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+
+.drag-handle-right {
+  background: linear-gradient(270deg, #14C0DA 0%, #0B6674 100%);
+  position: absolute;
+  z-index: 10;
+  width: 28px;
+  height: 28px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border: 1px solid #2a6660;
+  cursor: grab;
+  transition: all 0.2s;
+  left: var(--left);
+  top: var(--top);
+  transform: translateX(-50%);
+}
+
+
+.drag-handle-left {
+  background: linear-gradient(90deg, #14C0DA 0%, #0B6674 100%);
+  position: absolute;
+  z-index: 10;
+  width: 28px;
+  height: 28px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border: 1px solid #2a6660;
+  cursor: grab;
+  transition: all 0.2s;
+  left: var(--left);
+  top: var(--top);
+}
+
+
